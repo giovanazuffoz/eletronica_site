@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tia portal v20</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Componentes</a>
+            <a href="../html/clp.html">Clp</a>
+            <a href="../html/simulador.html">Simulações</a>
+            <a href="../html/Tiaportal.html">Tia Portal</a>
+        </nav>
+    </header>
+    <main class="portabilidade">
+        <h1>Controlador Lógico Programável</h1><br>
+        <p>O Controlador Lógico Programável (CLP) é um computador de estado sólido, baseado em microprocessadores,
+            projetado especificamente para controle de máquinas e processos em ambientes industriais severos. Sua
+            principal função é substituir a lógica cabeada de painéis de relés por uma lógica programável via software,
+            garantindo alta confiabilidade, flexibilidade e capacidade de diagnóstico em tempo real.</p><br><br>
+
+
+        <h6>Arquitetura de Hardware</h6><br>
+        <p>Diferente de um computador de uso geral, a arquitetura de um CLP é modular e robusta, composta por blocos
+            funcionais projetados para isolamento e eficiência</p>
+        <img class="plc" src="../img/clp-removebg-preview.png" alt="">
+
+        <h5>Unidade Central de Processamento (CPU)</h5>
+        <p>Contém o microprocessador responsável por executar o sistema operacional do equipamento, gerenciar a
+            comunicação e processar a lógica do programa do usuário.</p><br><br>
+
+        <h5>Módulos de Memória</h5>
+        <p>Divididos entre memória ROM (para o firmware do fabricante) e memória RAM/EEPROM (para armazenar o código do
+            usuário, temporizadores, contadores e tabelas de dados).</p><br><br>
+
+        <h5>Inputs</h5>
+        <p>Recebem os sinais elétricos do chão de fábrica (sensores, chaves, transmissores). Eles utilizam acopladores
+            ópticos para criar uma isolação galvânica entre a alta tensão do processo de campo e os circuitos
+            eletrônicos sensíveis da CPU.</p><br><br>
+
+        <h5>Outputs</h5>
+        <p>Recebem os comandos da CPU e os convertem em sinais elétricos de potência para acionar atuadores (contatores,
+            eletroválvulas, inversores de frequência). Podem ser do tipo relé, transistor ou triac.</p>
+
+            <img class="plc" src="../img/saidas02.png" alt="">
+
+        <h6>Scan Cycle</h6>
+        <p>A grande diferença técnica de um CLP para outros sistemas de processamento é o seu comportamento
+            determinístico.</p>
+        <p>O CLP não executa ações de forma aleatória, mas sim através de um ciclo repetitivo contínuo chamado Scan
+            Cycle, que ocorre em milissegundos.</p>
+
+        <img class="plc" src="../img/scan.png" alt="">
+
+        <h5>Input Scan</h5>
+        <p>A CPU verifica o estado elétrico de todos os bornes de entrada física e salva essas informações lógicas (0 ou
+            1) em uma área específica da memória chamada de Tabela Imagem das Entradas.</p><br><br>
+
+        <h5>Program Scan</h5>
+        <p>O microprocessador varre a lógica de programação criada pelo usuário (seja em Ladder, FBD, SCL ou STL) linha
+            por linha, da esquerda para a direita e de cima para baixo. Ele utiliza os dados da Tabela Imagem para
+            resolver a matemática e atualizar uma tabela interna temporária.</p><br><br>
+
+        <h5>Output Scan</h5>
+        <p>Após terminar de processar toda a lógica, a CPU transfere os resultados finais de uma só vez da Tabela Imagem
+            das Saídas para os cartões de saída física, energizando ou desenergizando os componentes da máquina.</p><br>
+        <hr>
+
+        <h2 class="sina">Sinaleira</h2>
+        <p>Para exemplificar a aplicação prática dos conceitos apresentados, confira no vídeo abaixo a simulação de um
+            circuito de sinaleira automatizado por CLP. O projeto demonstra o funcionamento da lógica sequencial e o uso
+            de temporizadores para controlar com precisão o tempo de acionamento de cada led, gerenciando a transição
+            das saídas digitais de forma automatizada.</p><br>
+
+        <video controls>
+            <source src="../img/sinaleira.mp4" type="video/mp4">
+        </video><br>
+        <footer>
+            <p class="footer">By Gi&copy;&trade; </p><br>
+        </footer>
+    </main>
+
+</body>
+
+</html>

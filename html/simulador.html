@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuitos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">Componentes</a>
+            <a href="../html/clp.html">Clp</a>
+            <a href="../html/simulador.html">Simulações</a>
+            <a href="../html/Tiaportal.html">Tia Portal</a>
+        </nav>
+    </header>
+    <main class="portabilidade">
+        <br>
+        <h1>Laboratório Digital Sesi Senai</h1><br>
+        <p>O simulador de eletrônica Laboratório Digital Sesi Senai, foi utilizado como ferramenta de aprendizagem,
+            apresentando os conceitos e circuitos de forma gradual e interativa. Por meio das simulações, é possível
+            compreender o funcionamento dos componentes passo a passo, facilitando o entendimento dos conteúdos e práticas na área da eletrônica.</p><hr>
+            
+            <p class="exerc"><strong>Exercícios:</strong></p><br>
+            <div class="cad2">
+                <h4 class="a">Acionamento Direto</h4><br>
+                <p>Um botão pulsador Normalmente Aberto (S1) controla a passagem de corrente. O LED 1 só acende enquanto o operador mantiver o dedo pressionando o botão.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab1.png" alt="">
+                    <img src="../img/labb1.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Acionamento Direto <br> com Proteção</h4><br>
+                <p>Contem um Disjuntor (Q1) de proteção, que serve para proteger o circuito de comando contra curtos-circuitos e permitir o desligamento da energia para manutenção.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab2.png" alt="">
+                    <img src="../img/albb2.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Sinalização Alternada</h4><br>
+                <p>Contém um botão (S1) com contatos duplos (um NA e um NF). Em estado de repouso, a energia passa pelo contato fechado, mantendo o LED 1 aceso. Ao pressionar S1, o LED 1 apaga e o LED 2 acende.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab3.png" alt="">
+                    <img src="../img/labb3.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Acionamento Indireto</h4><br>
+                <p>Aqui, o botão S1 não liga o LED diretamente. Ele energiza a bobina do contator K1. A magnetização de K1 fecha seu contato auxiliar (13-14), que então acende o LED 1. Isso isola o LED do botão.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab4.png" alt="">
+                    <img src="../img/albb4.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Acionamento Indireto <br> com sinalização</h4><br>
+                <p>Adiciona sinalização completa. Quando o botão é pressionado e K1 atua, seu contato auxiliar aberto (13-14) acende o LED 2, enquanto seu contato auxiliar fechado (21-22) abre e apaga o LED 1.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab5.png" alt="">
+                    <img src="../img/labb5.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Comando Liga/ <br> Desliga com Selo</h4><br>
+                <p>O botão S1 (NA) energiza o contator K1. O contato auxiliar de K1 (13-14) atua em paralelo com o botão, criando o selo, mantendo a energia mesmo após soltar o botão com mola. Para desligar o sistema, é necessário apertar o botão S0 (NF), que corta a energia do circuito inteiro.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab6.png" alt="">
+                    <img src="../img/labb6.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Comando de Reversão <br> com Intertravamento</h4><br>
+                <p>Circuito usado para motores que giram para ambos os lados. Tem comandos separados para ligar K1 no sentido horário ou K2 no sentido anti-horário. Contém intertravamento duplo onde contatos NF dos botões e dos próprios contatores impedem eletricamente que K1 e K2 sejam acionados ao mesmo tempo, evitando curtos-circuitos.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab7.png" alt="">
+                    <img src="../img/alb7.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Lógica com Temporizadores</h4><br>
+                <p>Um circuito sequencial usando relés temporizadores (KT1 e KT2). Após acionar K1, o temporizador KT1 começa a contar. Ao finalizar seu tempo, ele aciona o LED 1 e o temporizador KT2. O contato NF de KT2 corta a energia de KT1, criando um provável ciclo de pisca-pisca ou rearme automático.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab8.png" alt="">
+                    <img src="../img/lab8.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Botão de Emergência</h4><br>
+                <p>Adição cdo Botão de Emergência (SE). Ele é colocado no topo do circuito de comando, para segurança, garantindo que um acionamento do operador corte a energia de todo o painel imediatamente, priorizado antes de qualquer outra lógica.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab9.png" alt="">
+                    <img src="../img/albb9.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Diagrama de Força Trifásico</h4><br>
+                <p>Apresenta as três fases (R, S, T) passando por um disjuntor trifásico (Q1), pelos contatos principais de potência do contator K1, e alimentando um Motor (M) que está em partida triângulo.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab10.png" alt="">
+                    <img src="../img/lab10.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Comando <br> Partida Estrela-Triângulo</h4><br>
+                
+                <p>Este circuito de comando utiliza três contatores (K1, K2, K3) e um relé temporizador (KT1). O objetivo é reduzir o pico de corrente na partida do motor. Ao pressionar o botão de ligar, o circuito aciona K1 e K3 simultaneament, fechando o motor em Estrela e inicia a contagem do tempo. Após alguns segundos, o temporizador desliga K3 e aciona K2 mudando o fechamento para Triângulo, mantendo K1 ligado. Há um intertravamento entre K2 e K3 para evitar curto-circuito.</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab11.png" alt="">
+                    <img src="../img/lab11.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+            <div class="cad2">
+                <h4 class="a">Força</h4>
+                <h4 class="a">Partida Estrela-Triângulo</h4><br>
+                <p>Mostra as três fases da rede elétrica descendo para o motor (que deve ter 6 terminais acessíveis). O contator K1 atua como contator principal (alimentando as pontas 1, 2 e 3 do motor). O contator K3, quando acionado na partida, curto-circuita as pontas 4, 5 e 6 (fechamento Estrela). Depois, K3 abre e K2 fecha, ligando as pontas 4, 5 e 6 diretamente nas fases correspondentes para o funcionamento normal (fechamento Triângulo).</p><br>
+    
+                <div class="video">
+                    <img src="../img/lab12.png" alt="">
+                    <img src="../img/lab12.jpeg" alt="">
+                </div><br>
+            </div><hr class="simu">
+
+        <h1>CADe SIMU</h1><br>
+        <p>O CADe SIMU é um software educacional intuitivo e amplamente utilizado nas áreas de eletrotécnica e automação
+            industrial. Ele permite o desenho e a simulação de diagramas de comandos elétricos, pneumáticos e circuitos
+            de potência. É uma excelente ferramenta para estudantes e profissionais testarem lógicas de relés, sistemas
+            de intertravamento e painéis de acionamento de motores antes da montagem física, oferecendo uma visualização
+            em tempo real do estado dos componentes e do fluxo de energia.</p><br>
+
+        <p class="circuitos"><strong>Circuitos simulados:</strong></p><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Acionamento Direto <br> Simples</h4><br>
+            <p>Um botão pulsador normalmente aberto (NA) comanda diretamente uma lâmpada. A carga só permanece ligada
+                enquanto o botão estiver sendo fisicamente pressionado.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e1.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Sinalização Alternada</h4><br>
+            <p>Utiliza um botão com duplo contato (um NA e um NF acionados simultaneamente). Em estado de repouso, a energia passa pelo contato fechado, mantendo a primeira lâmpada acesa. Ao pressionar o botão, o contato fechado abre (apagando a primeira luz) e o contato aberto fecha (acendendo a segunda).</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e2.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+        
+        <div class="cad1">
+            <h4 class="a">Acionamento Indireto</h4><br>
+            <p>O botão não alimenta a lâmpada diretamente. Em vez disso, ele energiza a bobina de um relé/contator (K1). Quando a bobina é magnetizada, ela fecha o contato auxiliar de K1, que por sua vez acende a lâmpada. Ao soltar o botão, o sistema desliga.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e3.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Contato de Selo</h4><br>
+            <p>Ao pressionar o botão, o contator K1 é energizado e fecha seu próprio contato NA em paralelo com o botão. Quando o usuário solta o botão, a energia continua passando pelo contato do contator, mantendo o circuito ligado ("memorizado"). As lâmpadas sinalizam os estados de repouso e operação.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e4.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Comando Liga/Desliga</h4><br>
+            <p>Possui um botão de Liga (NA), um botão de Desliga (NF) e o circuito de selo. O sistema é ativado pelo botão de Liga, mantém-se operando pelo selo de K1 e só é interrompido quando o botão Desliga é pressionado, cortando a alimentação da bobina.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e5.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Partida Direta <br> de Motor Trifásico</h4><br>
+            <p>Apresenta a integração entre o circuito de comando (à esquerda) e o diagrama de potência/força (à direita). Demonstra o acionamento de um motor trifásico usando a lógica Liga/Desliga. É possível notar a inclusão de componentes de proteção, como os disjuntores (D1, D2) e os contatos do relé térmico (F1), que protegem o motor contra sobrecargas.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e6.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+
+        <div class="cad1">
+            <h4 class="a">Partida Direta <br> com Reversão</h4><br>
+            <p>Circuito mais complexo que utiliza dois contatores (K1 e K2) para permitir que o motor gire nos dois sentidos. Utiliza o intertravamento elétrico: contatos NF de K1 na linha de K2 e vice versa. Isso garante que, mesmo que o operador aperte os dois botões ao mesmo tempo, os dois contatores nunca fecharão juntos, prevenindo um curto-circuito na rede de força.</p><br>
+
+            <div class="video">
+                <video controls>
+                    <source src="../img/e7.mp4" type="video/mp4">
+                </video>
+            </div><br>
+        </div><hr class="simu">
+ <footer>
+        <p class="footer">By Gi&copy;&trade; </p><br>
+    </footer>
+    </main>
+
+
+   
+</body>
+
+</html>

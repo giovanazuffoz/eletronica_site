@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tia portal v20</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Componentes</a>
+            <a href="../html/clp.html">Clp</a>
+            <a href="../html/simulador.html">Simulações</a>
+            <a href="../html/Tiaportal.html">Tia Portal</a>
+        </nav>
+    </header>
+    <main class="portabilidade">
+          
+        <h1>Tia portal</h1><br>
+        <div class="tia">
+        <p>Enquanto os simuladores criam uma base sólida e segura de raciocínio lógico e diagramas de comandos elétricos, é no TIA Portal (da Siemens) que a verdadeira Engenharia de Automação acontece.</p>
+        <p>É através deste software que pegamos a lógica de relés que aprendemos na teoria e a traduzimos para os microprocessadores dos PLCs</p><br>
+
+        <h6>Configurando seu Primeiro Projeto no TIA Portal</h6><hr>
+
+        <h5>Criando o Projeto</h5>
+        <img src="../img/um.png" alt="">
+        <p>Na tela inicial do software, clique em <strong>Create new project</strong>. Digite um nome para o seu projeto, escolha a pasta de destino e clique no botão "Create".</p><br>
+        <h5>Adicionando o Hardware</h5>
+        <img src="../img/dois.png" alt="">
+        <p>Após o projeto ser carregado, selecione a opção <strong>Configure a device</strong> na tela inicial e, em seguida, clique no botão "Add new device".</p><br>
+        <h5>Escolhendo o PLC</h5>
+        <img src="../img/tres.png" alt="">
+        <p>Uma lista de equipamentos aparecerá. Siga o caminho da família de CLP que você for utilizar. Escolha o modelo exato do seu equipamento (por exemplo, CPU 1215C DC/DC/DC) e a versão de firmware correspondente. Clique em "Add". O software mudará para a Project view.</p><br>
+       
+        <h5>Ladder</h5>
+        <img src="../img/quatro.png" alt="">
+        <p>Abra a pasta <strong>Program blocks</strong> e dê um duplo clique no arquivo Main [OB1]. É nesta tela (Network) que você irá estruturar o seu diagrama lógico.</p><br>
+
+        <h6>Contatos Básicos</h6><hr>
+        <h5>Contato NA</h5>
+        <img src="../img/na.png" alt="">
+            
+        <p>Funciona como um interruptor desligado. Ele só permite a passagem da energia lógica quando a variável associada a ele for acionada (nível lógico 1).</p><br>
+        <h5>Contato NF</h5>
+        <img src="../img/nf.png" alt="">
+        <p>Funciona como um interruptor ligado por padrão. Ele permite a passagem contínua de energia enquanto estiver em estado de repouso (nível lógico 0) e corta o sinal quando é acionado.</p><br> 
+
+        <h5>Set e Reset</h5>
+        <img src="../img/setreset.png" alt="">
+        <p>As bobinas Set (S) e Reset (R) memorizam o estado de uma saída de forma permanente, ligando ou desligando a saída com apenas um pulso de ativação.</p>
+        <p>Na bobina S, você define a ativação definitiva da tag; na bobina R, você define o desligamento da mesma tag.</p>
+        <p>Quando a bobina S receber um sinal, aciona a saída imediatamente e a mantém ligada, mesmo que o sinal desapareça. Quando a bobina R receber um sinal, desliga a saída imediatamente e a mantém apagada. Se ambos os sinais forem acionados ao mesmo tempo, o Reset ganha e a saída permanece desligada, pois o CLP faz a leitura do programa de cima para baixo e executa a linha do Reset por último.</p><br>
+
+
+
+        <h6>Temporizadores, contadores e comparadores</h6><hr>
+        <h5>Temporizador TON <br> (Atraso na Ligação)</h5>
+        <img src="../img/ton.png" alt="">
+        <p>O temporizador ON só aciona a sua saída após um tempo pré-determinado depois de receber o sinal de ativação.</p>
+        <p>No pino PT, você define o tempo desejado.</p>
+        <p>Quando receber o sinal, espera o tempo determinado e aciona a saída. Se o sinal for cortado antes do tempo acabar, a contagem é zerada imediatamente.</p><br>
+        <h5>Temporizador TOF <br> (Atraso no Desligamento)</h5>
+        <img src="../img/tof.png" alt="">
+        <p>O temporizador Off liga a saída imediatamente ao receber o sinal, mas atrasa o desligamento quando o sinal é removido.</p>
+        <p>Assim que recebe energia, liga a saída.</p> 
+        <p>Quando o sinal de entrada é desligado, o tempo configurado no pino PT começa a ser contado. Somente quando essa contagem termina é que a saída desativada.</p><br>
+        
+       
+        <h5>Contador CTU</h5>
+        <img src="../img/ctu.png" alt="">
+        <p>O contador CTU só aciona a sua saída após atingir uma quantidade pré-determinada de pulsos na sua entrada.</p>
+        <p>No pino PV, você define a quantidade desejada.</p>
+        <p>Quando o pino CU receber um sinal, soma +1 na contagem e aciona a saída ao atingir o valor determinado. Quando o pino R (Reset) receber um sinal, a contagem e a saída são zeradas imediatamente.</p><br>
+        <h5>Contador CTUD</h5>
+        <img src="../img/ctdu.png" alt="">
+        <p>O contador CTUD permite tanto somar quanto subtrair pulsos da mesma contagem, acionando saídas diferentes para o limite superior e inferior.</p>
+        <p>No pino PV, você define a quantidade máxima desejada.</p>
+        <p>Quando o pino CU receber um sinal, soma +1 na contagem e aciona a saída QU ao atingir o valor determinado. Quando o pino CD receber um sinal, subtrai -1 na contagem e aciona a saída QD quando o valor chegar a zero ou menos.</p>
+        <p>Quando o pino R (Reset) receber um sinal, a contagem vai para zero imediatamente.</p><br>
+
+        <h5>Comparadores</h5>
+        <img src="../img/comaprador.png" alt="">
+        <p>Os comparadores de monitoram um valor constantemente e só permitem a passagem da energia elétrica se a condição matemática for verdadeira (Comparador Maior que (>) utilizado como exemplo).</p>
+        <P>Na parte superior do bloco, você define a tag que será monitorada em tempo real; já na parte inferior, você define o número limite de referência.</P>
+        <p>Quando a contagem ultrapassar o limite, o comparador fecha o contato imediatamente e envia um sinal de ativação.</p><br>
+
+        <h6>Bloco de Funções</h6><hr>
+        <p>Um Function Block (FB) é um bloco de código que você escreve uma vez e usa várias.</p>
+        <p>A diferença dele para uma função comum é que o FB tem memória própria.</p>
+        <p>Se você tiver vários motores idênticos na fábrica, você pode utilizar o mesmo FB todas as vezes</p><br>
+        <h5>Tags</h5>
+        <img src="../img/tagss.png" alt="">
+        <p>Na Dafault tag Table, você declara as variáveis que existem fisicamente na máquina, com seu indereço respectivo.</p>
+        <p class="centro">I: entradas;<br>
+        Q: Saídas; <br>
+        M: Memórias;
+        </p><hr class="fb">
+
+        <img src="../img/criando.png" alt="">
+        <p>Nos blocos de programação aperte em Add new block, escolha Function block (FB),defina o nome e selecione a linguagem LAD (Ladder)</p><hr class="fb">
+        <img src="../img/varias.png" alt="">
+        <p>Dentro do FB, crie as variáveis locais na tabela do topo.</p>
+        <p class="centro">
+            Entradas: Input; <br>
+            Saídas: Outputs; 
+           
+        </p>
+        <p>Perceba que essas variáveis não tem endereço, pois serão "amarradas" a seu endereço físico no data block.</p>
+        <img src="../img/sistema.png" alt="">
+        <p>Faça o programa desejado com as variáveis da própria função.</p><hr class="fb">
+
+        <img src="../img/db.png" alt="">
+        <p>No OB1, arraste o bloco de função para a Network para criar seu banco de dados, que irá chamar sua função.</p><hr class="fb">
+        <img src="../img/dbb.png" alt="">
+        <p>Agora, "amarre" as variáveis da função ao seu respectivo endereço físico.</p><hr class="fb">
+        </div>
+
+        
+<footer>
+        <p class="footer">By Gi&copy;&trade; </p><br>
+    </footer>
+    </main>
+    
+</body>
+
+</html>
